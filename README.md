@@ -19,18 +19,18 @@ bacially ACID properties...
 
 ## 2. Technology Stack
 
-  Component              Technology
-  ---------------------- -----------------------------
-  Runtime                Node.js
-  Backend Framework      Express.js
-  Programming Language   JavaScript (ES Modules)
-  Database               PostgreSQL
-  ORM                    Prisma
-  Authentication         JWT
-  Password Hashing       bcrypt
-  Frontend               React + Vite (later)
-  API Testing            Postman
-  Containerisation       Docker (optional initially)
+| Component | Technology |
+|---|---|
+| Runtime | Node.js |
+| Backend Framework | Express.js |
+| Programming Language | JavaScript (ES Modules) |
+| Database | PostgreSQL |
+| ORM | Prisma |
+| Authentication | JWT |
+| Password Hashing | bcrypt |
+| Frontend | React + Vite (later) |
+| API Testing | Postman |
+| Containerisation | Docker (optional initially) |
 
 ## 3. Backend Architecture
 
